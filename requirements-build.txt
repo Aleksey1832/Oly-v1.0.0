@@ -1,0 +1,4 @@
+# Separate build requirements; install only when building.
+# Current local baseline; this is not a complete hash-locked build environment.
+-r requirements.txt
+Nuitka==4.2

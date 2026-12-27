@@ -1,0 +1,97 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# === Виртуальное окружение ===
+.venv/
+venv/
+env/
+ENV/
+
+# === PyInstaller ===
+build/
+dist/
+*.spec.bak
+*.spec
+*.exe
+
+# === PyArmor ===
+pyarmor-dist/
+pyarmor-runtime/
+*.pyarmor
+
+# === База данных ===
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# === Логи ===
+logs/*.log
+logs/*.log.*
+logs/*.txt
+
+# === Лицензии (генерируются при запуске) ===
+*.dat
+*.key
+*.lic
+
+# === Временные файлы ===
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === IDE и редакторы ===
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# === Системные файлы ===
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# === Тестовые файлы ===
+test_output/
+coverage/
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Секреты ===
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.token
+.secrets/
+core/secrets.py
+_ADMIN_STUFF/keygen.py
+_ADMIN_STUFF/
+
+# === Документация ===
+crash_log.txt
+
+# === Сборка и Установка ===
+/Oly.exe
+/installer.iss
+/installer
+
+# === Local assets (not public Git content) ===
+/assets/
+/keygen.py
+/Oly_Private/
